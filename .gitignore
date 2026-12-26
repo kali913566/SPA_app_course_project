@@ -1,0 +1,29 @@
+# Виртуальное окружение
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# База данных и служебные файлы SQLite
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Среда разработки
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Логи и временные файлы
+*.log
+tmp/
